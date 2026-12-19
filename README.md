@@ -2,7 +2,7 @@
 
 Numerical code accompanying the preprint
 
-J. F. Fraga, "Integrated entanglement and holographic entropy inequalities in multiqubit states", Preprints.org (2026). DOI: [article DOI].
+J. F. Fraga, "Integrated entanglement and holographic entropy inequalities in multiqubit states", Preprints.org (2026). DOI:     https://doi.org/10.5281/zenodo.25421541
 
 ## Purpose
 
