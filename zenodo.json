@@ -1,0 +1,12 @@
+{
+  "title": "Code for \"Integrated entanglement and holographic entropy inequalities in multiqubit states\"",
+  "version": "1.2",
+  "publication_date": "2026-12-20",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Python notebooks and scripts that reproduce all numerical results of the preprint \"Integrated entanglement and holographic entropy inequalities in multiqubit states\" (J. F. Fraga, 2026), including the revision calculations.",
+  "creators": [
+    {"name": "Fraga, Jorge F.", "orcid": "0000-0002-5137-8543", "affiliation": "Independent Researcher, San Gabriel, Ecuador"}
+  ],
+  "keywords": ["holographic entropy cone", "monogamy of mutual information", "perfect tensors", "integrated information", "multipartite entanglement"]
+}

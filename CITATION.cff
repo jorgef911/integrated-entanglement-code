@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for \"Integrated entanglement and holographic entropy inequalities in multiqubit states\""
+version: "1.2"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25421541"
+license: MIT
+repository-code: "https://github.com/jorgef911/integrated-entanglement-code"
+authors:
+  - family-names: "Fraga"
+    given-names: "Jorge F."
+    orcid: "https://orcid.org/0000-0002-5137-8543"
+    affiliation: "Independent Researcher, San Gabriel, Ecuador"

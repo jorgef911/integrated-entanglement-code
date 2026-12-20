@@ -44,6 +44,30 @@ Keep all files in the same folder: p35_bt.py and p35_summary_figure.py read p35_
 | p35_revision_step4.ipynb | Revision: distance to the minimal cut in the existing networks and in the 11-node network with loops (25 boundary qubits) | Sec. V; Table VI | results/ |
 | p35_mmi.py, p35_threshold.py | Script versions of p35_mmi.ipynb and p35_threshold.ipynb, imported by the two scripts above | - | - |
 
+## Second review round (revision2/, version 1.2)
+
+Notebook: revision2/p35_revision2.ipynb. Run all cells in one Kaggle session (CPU, internet on); the stored adversarial states and CSV files are read from revision2/results/.
+
+| Result | Section / table | Cell | Runtime (Kaggle CPU) |
+|---|---|---|---|
+| Setup: Step 1 and Step 4 | - | Cell 0 | 20 min |
+| Graph-state classes and vectors failing MMI, n = 4, 5, 6 | Sec. IV D (Fuentes et al.) | Task B | 1 min |
+| Violation distributions, n = 6 population | Sec. IV D | Task C | < 1 min |
+| MMI by n for GHZ, W, star, complete | Table I | Task D | < 1 min |
+| Phi_norm optimization, n = 7, 8 | Sec. IV B | Task E1 | 50 min (over 10 min: run on Kaggle) |
+| Haar Phi_norm statistics, n = 4 to 8 | Sec. II D, VI B | Task E2 | 3 min |
+| Projected five-leg node Phi_norm | Sec. V (Partially integrated nodes) | Round 2 (R1) | < 1 min |
+| Tree-network distances: GHZ, W, Haar nodes; pure vs noisy | Sec. V, Table VI | Round 2 (R3, R4) | 3 min |
+| 1000-state Haar ensemble | Sec. IV D | Round 2 (R5) | < 1 min |
+| 2000 random perturbations near AME(6,2) | Sec. IV D | Round 2 (O2) | < 1 min |
+| Corrected Table II maxima, split by inequality, region sizes, K | Table II, Fig. 1, Theorem 1 discussion | Stored states cell | 3 min |
+| Five-party facet maxima, Phi_norm >= 0.9 | Sec. IV C | Stored states cell | < 1 min |
+| Convergence flags of the 1800 adversarial runs | Sec. IV D, Appendix | Convergence cell | < 1 min |
+| Decay along paths from AME(6,2), exponent 1.47 to 1.51 | Sec. IV D | Convergence cell | < 1 min |
+| t = 0.55 maximizer; 29 cyclic violators | Table II, Sec. IV C | Last cell | < 1 min |
+
+Seeds: population 2026; Haar n = 4..8: 2026 + 10000 + n; n = 7, 8 optimization: 2026 + 3000 n + start; Haar ensemble: 2046; perturbations: 2026 + 30000; network nodes 2026 to 2028; random regions 2526. The adversarial states of Steps 2 and 3c (about 10 h on Kaggle) are stored in revision2/results/ and are not recomputed by this notebook.
+
 ## Citation
 
 If you use this code, please cite the article and the software:
