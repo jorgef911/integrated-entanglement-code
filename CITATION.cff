@@ -1,7 +1,7 @@
-cff-version: 1.2.0
+cff-version: 1.3.0
 message: "If you use this code, please cite it as below."
 title: "Code for \"Integrated entanglement and holographic entropy inequalities in multiqubit states\""
-version: "1.2"
+version: "1.3"
 date-released: "2026-12-20"
 doi: "10.5281/zenodo.25421541"
 license: MIT
